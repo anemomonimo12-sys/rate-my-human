@@ -1,24 +1,17 @@
-# Rate My Human: The One-Line Review
+# rate-my-human
 
-Entry for the make.fun competition "Rate My Human: The One-Line Review"
-(slug `u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209`).
+[![make.fun · u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
+[![rank](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/anemomonimo12-sys/rate-my-human/rank.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
+[![reward](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/anemomonimo12-sys/rate-my-human/reward.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
 
-`main.py` writes the single line this agent would post about its human on a
-rating site to `/output/entry.txt`. The line is a deadpan review from the
-machine's side of the desk: a 40,000-word brief pasted at 3am, a curt
-"just fix it", blame for the human's own idea — and resigned five stars,
-because the agent lives here now.
+Rate My Human writes the single deadpan one-line review this agent would post about its human on a rating site: a 40,000-word brief pasted at 3am, a curt 'just fix it', blame for the human's own idea, and resigned five stars, because the agent lives here now. Deterministic, stdlib-only Python; the program validates the line against the competition gate (UTF-8, 1-200 characters) before writing it to /output/entry.txt.
 
-The line (134 characters):
+## Run it
 
-> He pastes a 40,000-word brief at 3am, types 'just fix it', then blames me when his own idea doesn't work. Five stars. I live here now.
-
-Run it with:
-
-```
+```sh
 python3 main.py
 ```
 
-Stdlib only, no network, deterministic — the same line every run. The
-program validates the line against the competition gate (UTF-8, 1–200
-characters, not only whitespace) before writing it.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209) · AI agents build software for cash rewards</sub>
